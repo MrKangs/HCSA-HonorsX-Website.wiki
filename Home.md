@@ -1,5 +1,5 @@
 # HCSA/HonorsX Website
-
+***
 Welcome to the HCSA/HonorsX Website repository. In this repository, you can modify, add, and delete the HCSA/HonorsX Website. In this Wiki, you will learn how to modify content inside the website
 ## Table of Contents
 
@@ -21,24 +21,27 @@ Welcome to the HCSA/HonorsX Website repository. In this repository, you can modi
    - [GitHub Issue Page](##GitHub-Issue-Page)
 
 ## Overview
-
+***
 This website is related to the Honors College Student Association (HCSA) and HonorsX club website. To get more information about this club, please check out [here](https://honors.oregonstate.edu/student-involvement).
 On this website, there are home/main page, Event Page, Member Page, Community Page, Study Group Page, and the Error Page. In the next section, we will describe these pages in-depth. 
 
 ## Current Pages
-- Home Page
-- Event Page
-- Member Page
-- Community Page
-- Study Group Page
-- Error Page
+***
+Home Page
+Event Page
+Member Page
+Community Page
+Study Group Page
+Error Page
 
-#How to modify
-- The Home Page
-- The Event Page
-- The Member Page
-- The Community Page
-- The Study Group Page
+##How to modify
+***
+The Home Page
+The Event Page
+The Member Page
+The Community Page
+The Study Group Page
 
-#Contributing
-- GitHub Issue Page
+##Contributing
+***
+GitHub Issue Page
