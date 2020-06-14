@@ -26,19 +26,19 @@ This website is related to the Honors College Student Association (HCSA) and Hon
 On this website, there are home/main page, Event Page, Member Page, Community Page, Study Group Page, and the Error Page. In the next section, we will describe these pages in-depth. 
 
 ## Current Pages
-### Home Page
-### Event Page
-### Member Page
-### Community Page
-### Study Group Page
-### Error Page
+- Home Page
+- Event Page
+- Member Page
+- Community Page
+- Study Group Page
+- Error Page
 
-#How to modify
-##The Home Page
-##The Event Page
-##The Member Page
-##The Community Page
-##The Study Group Page
+##How to modify
+- The Home Page
+- The Event Page
+- The Member Page
+- The Community Page
+- The Study Group Page
 
-#Contributing
-##GitHub Issue Page
+##Contributing
+- GitHub Issue Page
