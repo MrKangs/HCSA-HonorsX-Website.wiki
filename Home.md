@@ -4,13 +4,13 @@ Welcome to the HCSA/HonorsX Website repository. In this repository, you can modi
 ## Table of Contents
 
 - [Overview](##Overview)
-- [Current Pages](##Current-Pages)
- - [Home Page](###Home-Page)
- - [Event Page](###Event-Page)
- - [Member Page](###Member-Page)
- - [Community Page](###Community-Page)
- - [Study Group Page](###Study-Group-Page)
- - [Error Page](###Error-Page)
+- [Current Pages](#Current-Pages)
+ - [Home Page](#Home-Page)
+ - [Event Page](#Event-Page)
+ - [Member Page](#Member-Page)
+ - [Community Page](#Community-Page)
+ - [Study Group Page](#Study-Group-Page)
+ - [Error Page](#Error-Page)
 - How to modify the...
   - Home Page
   - Event Page
@@ -22,7 +22,7 @@ Welcome to the HCSA/HonorsX Website repository. In this repository, you can modi
 
 ## Overview
 
-This website is related to the Honors College Student Association (HCSA) and HonorsX club website. To get more information about this club, please check out (here)[https://honors.oregonstate.edu/student-involvement]
+This website is related to the Honors College Student Association (HCSA) and HonorsX club website. To get more information about this club, please check out [here](https://honors.oregonstate.edu/student-involvement).
 On this website, there are home/main page, Event Page, Member Page, Community Page, Study Group Page, and the Error Page. In the next section, we will describe these pages in-depth. 
 
 ## Current Pages
