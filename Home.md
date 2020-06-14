@@ -4,13 +4,13 @@ Welcome to the HCSA/HonorsX Website repository. In this repository, you can modi
 ## Table of Contents
 
 - [Overview](##Overview)
-- [Current Pages](##Current Pages)
- - [Home Page](###Home Page)
- - [Event Page](###Event Page)
- - [Member Page](###Member Page)
- - [Community Page](###Community Page)
- - [Study Group Page](###Study Group Page)
- - [Error Page](###Error Page)
+- [Current Pages](##Current-Pages)
+ - [Home Page](###Home-Page)
+ - [Event Page](###Event-Page)
+ - [Member Page](###Member-Page)
+ - [Community Page](###Community-Page)
+ - [Study Group Page](###Study-Group-Page)
+ - [Error Page](###Error-Page)
 - How to modify the...
   - Home Page
   - Event Page
