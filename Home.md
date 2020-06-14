@@ -11,12 +11,12 @@ Welcome to the HCSA/HonorsX Website repository. In this repository, you can modi
  - [Community Page](#Community-Page)
  - [Study Group Page](#Study-Group-Page)
  - [Error Page](#Error-Page)
-- [How to modify](##How-to-modify)
-  - [The Home Page](##The-Home-Page)
-  - [The Event Page](##The-Event-Page)
-  - [The Member Page](##The-Member-Page)
-  - [The Community Page](##The-Community-Page)
-  - [The Study Group Page](##The-Study-Group-Page)
+- [How to modify](#How-to-modify)
+  - [The Home Page](#The-Home-Page)
+  - [The Event Page](#The-Event-Page)
+  - [The Member Page](#The-Member-Page)
+  - [The Community Page](#The-Community-Page)
+  - [The Study Group Page](#The-Study-Group-Page)
 - [Contributing](##Contributing)
   - [GitHub Issue Page](##GitHub-Issue-Page)
 
@@ -33,12 +33,12 @@ On this website, there are home/main page, Event Page, Member Page, Community Pa
 - Study Group Page
 - Error Page
 
-##How to modify
+#How to modify
 - The Home Page
 - The Event Page
 - The Member Page
 - The Community Page
 - The Study Group Page
 
-##Contributing
+#Contributing
 - GitHub Issue Page
