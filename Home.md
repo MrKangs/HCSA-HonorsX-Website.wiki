@@ -34,7 +34,7 @@ Community Page
 Study Group Page
 Error Page
 
-##How to modify
+## How to modify
 ***
 The Home Page
 The Event Page
@@ -42,6 +42,6 @@ The Member Page
 The Community Page
 The Study Group Page
 
-##Contributing
+## Contributing
 ***
 GitHub Issue Page
