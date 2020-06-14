@@ -3,7 +3,7 @@
 Welcome to the HCSA/HonorsX Website repository. In this repository, you can modify, add, and delete the HCSA/HonorsX Website. In this Wiki, you will learn how to modify content inside the website
 ## Table of Contents
 
-- [Overview](##Overview)
+- [Overview](#Overview)
 - [Current Pages](#Current-Pages)
  - [Home Page](#Home-Page)
  - [Event Page](#Event-Page)
@@ -11,14 +11,14 @@ Welcome to the HCSA/HonorsX Website repository. In this repository, you can modi
  - [Community Page](#Community-Page)
  - [Study Group Page](#Study-Group-Page)
  - [Error Page](#Error-Page)
-- [How to modify](#How-to-modify)
-  - [The Home Page](#The-Home-Page)
-  - [The Event Page](#The-Event-Page)
-  - [The Member Page](#The-Member-Page)
-  - [The Community Page](#The-Community-Page)
-  - [The Study Group Page](#The-Study-Group-Page)
-- [Contributing](#Contributing)
-  - [GitHub Issue Page](#GitHub-Issue-Page)
+- [How to modify](##How-to-modify)
+  - [The Home Page](##The-Home-Page)
+  - [The Event Page](##The-Event-Page)
+  - [The Member Page](##The-Member-Page)
+  - [The Community Page](##The-Community-Page)
+  - [The Study Group Page](##The-Study-Group-Page)
+- [Contributing](##Contributing)
+  - [GitHub Issue Page](##GitHub-Issue-Page)
 
 ## Overview
 
