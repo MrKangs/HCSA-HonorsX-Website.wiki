@@ -33,27 +33,27 @@ On this website, there are home/main page, Event Page, Member Page, Community Pa
 ### Home Page
 [All information about the Home Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Home-Page)
 ### Event Page
-[All information about the Event Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Home-Page)
+[All information about the Event Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Event-Page)
 ### Member Page
-[All information about the Member Page]()
+[All information about the Member Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Member-Page)
 ### Community Page
-[All information about the Community Page]()
+[All information about the Community Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Community-Page)
 ### Study Group Page
-[All information about the Study Group Page]()
+[All information about the Study Group Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Study-Group-Page)
 ### Error Page
-[All information about the Error Page]()
+[All information about the Error Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Error-Page)
 ## How to modify
 ***
 ### The Home Page
 [All information about the Home Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Home-Page)
 ### The Event Page
-[All information about the Event Page]()
+[All information about the Event Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Event-Page)
 ### The Member Page
-[All information about the Member Page]()
+[All information about the Member Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Member-Page)
 ### The Community Page
-[All information about the Community Page]()
+[All information about the Community Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Community-Page)
 ### The Study Group Page
-[All information about the Study Group Page]()
+[All information about the Study Group Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Study-Group-Page)
 
 ## Contributing
 ***
