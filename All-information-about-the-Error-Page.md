@@ -1,0 +1,1 @@
+This will contain all the information about the error page information.
