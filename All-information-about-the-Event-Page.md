@@ -1,0 +1,1 @@
+This page will contain all information about the Event Page.
