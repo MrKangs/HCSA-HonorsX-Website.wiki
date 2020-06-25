@@ -12,7 +12,6 @@ Code
    - Event Page
    - Member Page
    - Community Service Page
-   - Study Group Page
    - Error Page
 - [Contributing](#Contributing)
    - [GitHub Issue Page](#GitHub-Issue-Page)
@@ -35,8 +34,6 @@ Reading this Wiki, I believe that you are the one that either interested to help
 [All information about the Member Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Member-Page)
 ### Community Service Page
 [All information about the Community Service Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Community-Service-Page)
-### Study Group Page
-[All information about the Study Group Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Study-Group-Page)
 ### Error Page
 [All information about the Error Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Error-Page)
 
