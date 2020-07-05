@@ -1,9 +1,7 @@
 # HCSA/HonorsX Website
 ***
 Welcome to the HCSA/HonorsX Website repository. In this repository, you can modify, add, and delete the HCSA/HonorsX Website. In this Wiki, you will learn how to modify content inside the website
-```
-Code
-```
+
 ## Table of Contents
 
 - [Overview](#Overview)
