@@ -33,7 +33,7 @@ Reading this Wiki, I believe that you are the one that either interested to help
 ### Community Service Page
 [All information about the Community Service Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Community-Service-Page)
 ### Error and Others Page
-[All information about the Error Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Error-and-Others-Page)
+[All information about the Error and Others Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Error-and-Others-Page)
 
 ## Contributing
 ***
