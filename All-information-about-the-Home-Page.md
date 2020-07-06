@@ -278,7 +278,8 @@ The last two codes are more focused on either the event page or community servic
 ### Code for Style
 ***
 For better understanding, it will be great to look at main.handlebars and homePage.handlebars as looking at this code below.
-'''
+
+```
 /* style.css*/
 /* General Setup */
 
@@ -457,7 +458,7 @@ h3{
     font-size: xx-large;
 }
 
-'''
+```
 The best way is to play around with it by entering something new inside each field and look the new look of the website. There are similar names from main.handlerbars and homePage.handlebars.   
 
 ### MongoDB
