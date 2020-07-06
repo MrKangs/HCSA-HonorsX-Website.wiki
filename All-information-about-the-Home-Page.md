@@ -26,6 +26,12 @@ Both of them can be maintained by accessing to MongoDB in the homeData Collectio
 If you want to change the image, you need to reupdate the image link. The order of the image will be followed from top to bottom as 1 to 4. 
 If you want to change the Goals & Mission or purpose message, then change goal1, goal2, or goal3 for the goal & mission statement and intro for purpose message.
 
+If you are comfortable using MongoDB and editing information on the Home page, then follow the guide that will be described under the MongoDB section that is part of the Contribute to the Home Page. 
+
+However, using MongoDB can be confusing to people, so if you don't know how then send a Github Issue on this repository.
+In the issue, you need to describe what you want to change in detail like how it is shown below. 
+![Guide of How to submit a GitHub Issue](https://github.com/MrKangs/HonorsX_WebSite/blob/documentation/Documentation/Home_Page/Home_Page_edit.PNG) 
+
 
 ## Contribute to the Home Page
 ***
