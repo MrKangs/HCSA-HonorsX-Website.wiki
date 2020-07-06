@@ -152,7 +152,8 @@ There are several code files that will be presented here. Please take look at it
 
 ```
 If you recall from the server-side code, you see a familiar name that is inside the ```{{}}```, which means a replacement for handlebars. What goes inside,```{{}}```, will be printed to the handlebars that will be a complete HTML file yet lighter. 
-You might see  ``` {{> event}} or {{> communityService}} ```
+You might see  ``` {{> event}}``` or ```{{> communityService}} ```. This will fill the last two code files in this section. 
+
 ```
 {{!Main Layout Template}}
 {{!main.handlebars}}
@@ -276,9 +277,189 @@ The last two codes are more focused on either the event page or community servic
 
 ### Code for Style
 ***
+For better understanding, it will be great to look at main.handlebars and homePage.handlebars as looking at this code below.
+'''
+/* style.css*/
+/* General Setup */
+
+header{
+    background-color: rgba(189, 180, 180, 0.76);
+    color: black;
+
+}
+
+body{
+    background-color: white;
+    color: black;
+    font-family: 'Fira Sans', sans-serif;
+    margin: 0;
+    font-size: large;
+
+}
+
+a{
+    text-decoration: none;
+    color: #d73f09;
+
+}
+
+a:hover{
+    text-decoration: underline;
+
+}
+
+h3{
+    color: #fcf6f6;
+
+}
+
+/* Nav Bar Set up */
+
+.site-title{
+    background-color: #d73f09;
+    color: white;
+    padding: 20px 30px;
+    margin: 0px;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+#head-logo{
+    height: 50px;
+    width: 100px;
+    padding-right: 5px;
+    padding-top: 5px;
+}
+
+#title-name{
+    margin: 0;
+    padding-top: 10px;
+}
+
+.navbar{
+    background-color: #d73f09;
+    font-size: 20px;
+    line-height: 22px;
+
+}
+
+.navlist{
+    margin: 0;
+    padding: 10px 30px;
+    border-bottom: 2px solid black;
+    border-top: 2px solid black;
+
+}
+
+.navitem{
+    display: inline-block;
+
+}
+
+.navlink a{
+    padding: 8px 10px;
+    display: inline-block;
+    color: white;
+
+}
+
+.navlink a:hover{
+    text-decoration: none;
+}
+
+/* Introduction Page Focus Setup */
+
+.home{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+
+#welcome{
+    color: #d73f09;
+    font-size: xx-large;
+    padding: 50px 10px;
+    min-width: 805px;
+}
+
+.full-image{
+
+    height: 10%;
+    width: 90%;
+    padding: 10px 50px;
+    text-align: center;
+    justify-content: center;
+
+}
+
+#intro{
+    justify-content: center;
+    text-align: center;
+    padding: 5px 50px;
+    font-size: x-large;
+}
+
+#left-side-image{
+    height: 40%;
+    width: 40%;
+    padding: 20px 50px;
+    padding-right: 30px;
+    text-align: left;
+    justify-content: left;
+
+}
+
+#right-side-image{
+    height: 40%;
+    width: 40%;
+    padding: 20px 50px;
+    padding-left: 30px;
+    text-align: right;
+    justify-content: right;
+
+}
+
+#goals{
+    padding: 10px 300px
+}
+
+#goals h2{
+    padding-bottom: 10px;
+    text-align: center;
+    margin: 0;
+
+}
+
+#goals-list{
+    float:center;
+    font-size: xx-large;
+
+}
+
+.goals-number{
+    padding: 10px 20px;
+    float: center;
+    width: 750px;
+    font-size: x-large;
+}
+
+#peek{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+#sub-title{
+    width: 600px;
+    font-size: xx-large;
+}
+
+'''
+The best way is to play around with it by entering something new inside each field and look the new look of the website. There are similar names from main.handlerbars and homePage.handlebars.   
+
 ### MongoDB
 ***
-
-```
-code
-```
+There will more detail about this part, but for now, just know that it is working. 
