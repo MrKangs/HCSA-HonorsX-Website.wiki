@@ -42,6 +42,8 @@ To contribute, I would recommend you have good understanding of website developm
 ***
 Inside MongoClient.connect(), you will find the code below. This is the only part is used for the server-side code. 
 ```
+// Can be found in server.js file
+const db = client.db('HCSA_HonorsX');
 const homeCollection = db.collection('homeData');
 const eventCollection = db.collection('eventData');
 const communityServiceCollection = db.collection('communityServiceData');
@@ -84,13 +86,198 @@ const communityServiceCollection = db.collection('communityServiceData');
     });    
   })});
 ```
-As you see, there is a lot of parts that looks almost the same.
-result is for the eventCollection, resultss is for the communityServiceCollection, and results is for the homeCollection.
+Once we call the address that has no ending after "/", it will look into the homeCollection first. In the homeCollection, it will be on object that will be printed stuff such as welcome message and other stuff that is related to the main home page where it says results[0].
+Then we that results(from homeCollection) in our hand, we will look into the eventCollection that will be called as result. This will add an event to the upcoming event and community service part. Anything that is related to result will be part of eventCollection.
+Last, we look into the communityServiceCollection where it says resultss(I had to name something that is related to results but not same as result or results). This is the same as how eventCollection works except it is for the community service. 
+
+- result is for the eventCollection
+- resultss is for the communityServiceCollection
+- results is for the homeCollection
+
+Since we are calling as array for all of them, it will be called as result[] or results[] or resultss[]. Since we just want the first one for both event and community service and there is only one object in the homeData, all of them will follow the idea of [0]. 
+
+If there is any way to make it look simple, please try and modify the code in a better way. It looks not as great as it is.
 
 
 ### Code for Handlebar or Client Side
+***
+There are several code files that will be presented here. Please take look at it or go to the files in the code. At the same time, it would make a better understanding if you look at server-side code with the following code together. 
+```
+{{!Home Page View Template}}
+{{!homePage.handlebars}}
+
+<main class = "home">
+<div id = "welcome">
+  <h1>{{welcome_message}}</h1>
+</div>
+
+<img class = "full-image" src = {{Image1}} >
+
+<div id = "intro">
+  <p>{{Intro}}
+  </p>
+</div>
+
+<img id = "left-side-image" src = {{Image2}}>
+<img id = "right-side-image" src = {{Image3}}>
+
+<div id = "goals"><h2>{{goal_message}}</h2>
+  <ol id = "goals-list">
+    <li class = "goals-number">
+        {{Goal1}}
+    </li>
+    <li class = "goals-number">
+        {{Goal2}}
+    </li>
+    <li class = "goals-number">
+        {{Goal3}}
+    </li>
+  </ol>
+</div>
+
+<img class = "full-image" src = {{Image4}}>
+
+<section id = "peek">
+  <h2 id= "sub-title">{{upcoming_event_message}}</h2>
+    <div class ="all-events">
+      {{> event}}
+    </div>
+    <div class = "all-community-services">
+      {{> communityService}}
+    </div>
+</section>
+
+
+</main>
+
+```
+If you recall from the server-side code, you see a familiar name that is inside the ```{{}}```, which means a replacement for handlebars. What goes inside,```{{}}```, will be printed to the handlebars that will be a complete HTML file yet lighter. 
+You might see  ``` {{> event}} or {{> communityService}} ```
+```
+{{!Main Layout Template}}
+{{!main.handlebars}}
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="icon" type="image/png" sizes="16x16" href="https://i.imgur.com/VXVhxFj.png">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.0/css/all.css" crossorigin="anonymous">
+    <title>HCSA/HonorsX</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel= "stylesheet" href = "/style.css" media="screen">
+    <script src="/search_event.js" defer></script>
+    <script src="/search_community_service.js" defer></script>
+    <script src = "{{script}}"></script>
+    <script src="https://cdn.jsdelivr.net/npm/handlebars@latest/dist/handlebars.runtime.js"></script>
+    <script src="/rsvpTemplate.js" charset="utf-8" defer></script>
+  </head>
+
+  <body>
+
+    <header>
+      <a href = "/">
+      <div class = "site-title">
+        <img id = "head-logo" src ="https://i.imgur.com/APclw7L.png" alt= "Logo">
+        <h1 id = "title-name">HCSA/HonorsX</h1>
+        </div>
+        </a>
+      <nav class="navbar">
+        <ul class="navlist">
+          <li class="navitem navlink">
+            <a href="/">Home</a>
+          </li>
+          <li class="navitem navlink">
+            <a href="/events">Events</a>
+          </li>
+          <li class="navitem navlink">
+            <a href="/community-service">Community Service</a>
+          </li>
+          <li class="navitem navlink">
+            <a href="/members">Members</a>
+          </li>
+
+        </ul>
+      </nav>
+    </header>
+    {{{body}}}
+  </body>
+
+</html>
+
+```
+The code above is the main page where the navigator bar and the homepage title is presented. We will go over in-depth in Error and Others Page. This code is for a reference.
+```
+{{!communityService.handlebars}}
+<section class = "community-service-holder">
+  <div id = "community-service-picture">
+    <img src={{sourceCom}} />
+  </div>
+  <div id = "community-service-name" class="community-service-name-search">
+    {{nameCom}}
+  </div>
+  <div id = "community-service-details">
+    {{detailsCom}}
+  </div>
+  <div id = "community-service-description">
+    {{descriptionCom}}
+  </div>
+  {{#unless faqtsCom}}
+    <div class="going">Look whos going!</div>
+  <div class="overall">
+  <div class="rsvp-holder">
+  <div id="community-service-rsvp" class = "community-service-rsvp-list{{@index}}">
+    {{#each going}}
+      {{> rsvp}}
+    {{/each}}
+  </div>
+    </div>
+    <div class="buttoninside">
+    {{> button}}
+    </div>
+  {{/unless}}
+  </div>
+</section>
+```
+```
+{{! event.handlebars}}
+<section class = "event-holder">
+  <div id = "event-picture">
+    <img src={{sourceEvent}} />
+  </div>
+  <div id = "event-name" class="event-name-search">
+    {{nameEvent}}
+  </div>
+  <div id = "event-details">
+    {{detailsEvent}}
+  </div>
+  <div id = "event-description">
+    {{descriptionEvent}}
+  </div>
+  {{#unless faqtsEvent}}
+    <div class="going">Look whos going!</div>
+  <div class="overall">
+  <div class="rsvp-holder">
+  <div id="event-rsvp" class = "event-rsvp-list{{@index}}">
+    {{#each going}}
+      {{> rsvp}}
+    {{/each}}
+  </div>
+    </div>
+    <div class="buttoninside">
+    {{> button}}
+    </div>
+  {{/unless}}
+  </div>
+</section>
+
+```
+The last two codes are more focused on either the event page or community service page. However, the home page uses these codes, it will be a good reference for the server-side code. 
+
+
 ### Code for Style
+***
 ### MongoDB
+***
 
 ```
 code
