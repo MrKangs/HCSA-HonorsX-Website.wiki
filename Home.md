@@ -63,4 +63,4 @@ If you make a change in the website that changes the whole looks while you maint
 
 ## Contributing
 If you make a change in the website that changes the whole looks while you modify the website, please update the Wiki for that certain page. It will be that is up to date that matches the information for each Wiki guide for newcomers. 
-That being said and noted in your head, please go to the inDevelopment branch and take a look at what should do. You can also request a GitHub Issue to add new features to the website. 
+That being said and noted in your head, please go to the inDevelopment branch and take a look at what should do. You can also request a GitHub Issue to add new features to the website. Click [here](https://github.com/MrKangs/HCSA-HonorsX-Website/tree/inDevelopment) to go inDevelopment branch.
