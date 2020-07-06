@@ -50,12 +50,12 @@ This guide will tell you how to maintain the website. However, please take a loo
 ![alt text](https://github.com/MrKangs/HonorsX_WebSite/blob/contentInformation/Reference/New_Issue.png "New Issue Button")
 3. Once you go in, Please put the label as enhancement like this:
 ![alt text](https://github.com/MrKangs/HonorsX_WebSite/blob/contentInformation/Reference/Create_New_Issue.png "Label enhancement")
-4. Then write the event/community service/study group name in the title and the description of the event/community service/study group in the Leave a comment section. If there any related poster, then you can simply drag them into the Leave a comment section. 
+4. Then write the event/community service name in the title and the description of the event/community service/study group in the Leave a comment section. If there any related poster, then you can simply drag them into the Leave a comment section. 
 5. Once you complete step 4, then select the Submit New Issue. Then the developer will be in working on it.
 
 ### Without GitHub Issue Page
 ***
-1. Simply email to the club member who is in charge of maintaining the website or kangken@oregonstate.edu. In the email, please attach every relevant information of the event/community service/study group that you are updating for. (The email address might not work, which I need to change that...)
+1. Simply email to the club member who is in charge of maintaining the website or kangken@oregonstate.edu. In the email, please attach every relevant information of the event/community service that you are updating for. (The email address might not work, which I need to change that...)
 
 ### Other parts
 ***
