@@ -18,13 +18,21 @@ At the end of the website, you will get a preview of both upcoming community ser
 
 ## Maintain the Home Page
 ***
+While other pages require more stuff to maintain the page up to date, this page requires barely or none. Here is the list of what to maintain. 
+1. Change Images up to date.
+2. Change the Goals & Mission, and purpose statement if there were any changes during the meeting.
+
+Both of them can be maintained by accessing to MongoDB in the homeData Collection. 
+If you want to change the image, you need to reupdate the image link. The order of the image will be followed from top to bottom as 1 to 4. 
+If you want to change the Goals & Mission or purpose message, then change goal1, goal2, or goal3 for the goal & mission statement and intro for purpose message.
+
 
 ## Contribute to the Home Page
 ***
-   ## Code for Server Side
-   ## Code for Handlebar or Client Side
-   ## Code for Style
-   ## MongoDB
+   ### Code for Server Side
+   ### Code for Handlebar or Client Side
+   ### Code for Style
+   ### MongoDB
 
 ```
 code
