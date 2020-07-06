@@ -11,9 +11,12 @@ Welcome to the HCSA/HonorsX Website repository. In this repository, you can modi
    - Member Page
    - Community Service Page
    - Error and Other Pages
-- [Contributing](#Contributing)
+- [Maintaining](#Maintaining)
    - [GitHub Issue Page](#GitHub-Issue-Page)
+   - [Without GitHub Issue Page](#Without-GitHub-Issue-Page)
+   - [Other parts](#Other-parts)
 
+- [Contributing](#Contributing)
 ## Overview
 ***
 This website is related to the Honors College Student Association (HCSA) and HonorsX club website. To get more information about this club, please check out [here](https://honors.oregonstate.edu/student-involvement).
@@ -35,16 +38,29 @@ Reading this Wiki, I believe that you are the one that either interested to help
 ### Error and Others Page
 [All information about the Error and Others Page](https://github.com/MrKangs/HonorsX_WebSite/wiki/All-information-about-the-Error-and-Others-Page)
 
-## Contributing
+## Maintaining
 ***
+This guide will tell you how to maintain the website. However, please take a look at each page for certain requirements that must be entered.
 
 ### GitHub Issue Page
 ***
 1. Go to the Issue tab that can be found like this:
-![alt text](https://github.com/MrKangs/HonorsX_WebSite/blob/contentInformation/Reference/Issue_Page.png "GitHib Issue Page")
+![alt text](https://github.com/MrKangs/HonorsX_WebSite/blob/contentInformation/Reference/Issue_Page.png "GitHub Issue Page")
 2. Select the green button says New Issue
 ![alt text](https://github.com/MrKangs/HonorsX_WebSite/blob/contentInformation/Reference/New_Issue.png "New Issue Button")
 3. Once you go in, Please put the label as enhancement like this:
 ![alt text](https://github.com/MrKangs/HonorsX_WebSite/blob/contentInformation/Reference/Create_New_Issue.png "Label enhancement")
-4. Then write the event/community service/study group name in the title, and the description of the event/community service/study group in the Leave a comment section. If there any related poster, then you can simply drag them into the Leave a comment section. 
-5. Once you complete step 4, then select Submit New Issue. Then the developer will be in working on it.
+4. Then write the event/community service/study group name in the title and the description of the event/community service/study group in the Leave a comment section. If there any related poster, then you can simply drag them into the Leave a comment section. 
+5. Once you complete step 4, then select the Submit New Issue. Then the developer will be in working on it.
+
+### Without GitHub Issue Page
+***
+1. Simply email to the club member who is in charge of maintaining the website or kangken@oregonstate.edu. In the email, please attach every relevant information of the event/community service/study group that you are updating for. (The email address might not work, which I need to change that...)
+
+### Other parts
+***
+If you make a change in the website that changes the whole looks while you maintaining the website, please update the Wiki for that certain page. It will be that is up to date that matches the information for each Wiki guide for newcomers. 
+
+## Contributing
+If you make a change in the website that changes the whole looks while you modify the website, please update the Wiki for that certain page. It will be that is up to date that matches the information for each Wiki guide for newcomers. 
+That being said and noted in your head, please go to the inDevelopment branch and take a look at what should do. You can also request a GitHub Issue to add new features to the website. 
