@@ -2,7 +2,7 @@
 
 - [Overview](#Overview)
 - [Maintain the Member Page](#Maintain-the-Member-Page)
-- [Contribute to the Home Page](#Contribute-to-the-Home-Page)
+- [Contribute to the Member Page](#Contribute-to-the-Member-Page)
    - [Code for Server Side](#Code-for-Server-Side)
    - [Code for Handlebar/Client Side](#Code-for-Handlebar-or-Client-Side)
    - [Code for Style](#Code-for-Style)
