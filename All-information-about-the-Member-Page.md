@@ -32,7 +32,7 @@ If you want to update the link of their account, then you can modify it as well.
 
 If you want to remove a member, then simply click the trash icon then update the button on the bottom right on the member information box you want to remove.
 
-If you want to add a new member, then click Add Data, then Insert Document. Then copy and fill the area where it is in [].
+If you want to add a new member, then click Add Data, then Insert Document. Then copy the following below, fill the area where it is in [], and paste it on the pop-up. Once you are done, then click Insert.
 ```
 {
     "source": "[Link for Picture]",
@@ -63,115 +63,64 @@ Inside MongoClient.connect(), you will find the code below. This is the only par
 ```
 // Can be found in server.js file
 const db = client.db('HCSA_HonorsX');
-const homeCollection = db.collection('homeData');
-const eventCollection = db.collection('eventData');
-const communityServiceCollection = db.collection('communityServiceData');
-  app.get('/', function(req, res, next) {
-    homeCollection.find().toArray()
+const peopleCollection = db.collection('peopleData');
+// This statment will manage the Member Page
+  app.get('/members', function(req, res, next){
+    peopleCollection.find().toArray()
     .then(results => {
-      eventCollection.find().toArray()
-      .then(result => {
-        communityServiceCollection.find().toArray()
-        .then(resultss => {
-          res.render("homePage", {
-            welcome_message: results[0].Welcome_Message,
-            Intro: results[0].intro,
-            goal_message: results[0].Goal_Message,
-            Goal1: results[0].goal1,
-            Goal2: results[0].goal2,
-            Goal3: results[0].goal3,
-            upcoming_event_message: results[0].Upcoming_Event_Message,
-            Image1: results[0].image1,
-            Image2: results[0].image2,
-            Image3: results[0].image3,
-            Image4: results[0].image4,
-            sourceEvent: result[0].source,
-            nameEvent: result[0].name,
-            detailsEvent: result[0].details,
-            descriptionEvent: result[0].description,
-            goingEvent: result[0].going,
-            faqtsEvent: "true",
-            sourceCom: resultss[0].source,
-            nameCom: resultss[0].name,
-            detailsCom: resultss[0].details,
-            descriptionCom: resultss[0].description,
-            goingCom: resultss[0].going,
-            faqtsCom: "true"
-          });
-        })
-
-      console.log("Serving the Home Page");
+      res.render('peoplePage', {
+        PEOPLE: results
+      });
+      console.log("Serving the Members Page");
       res.status(200);
-    });    
-  })});
+    });
+  });
+  
 ```
-Once we call the address that has no ending after "/", it will look into the homeCollection first. In the homeCollection, it will be on object that will be printed stuff such as welcome message and other stuff that is related to the main home page where it says results[0].
-Then we that results(from homeCollection) in our hand, we will look into the eventCollection that will be called as result. This will add an event to the upcoming event and community service part. Anything that is related to result will be part of eventCollection.
-Last, we look into the communityServiceCollection where it says resultss(I had to name something that is related to results but not same as result or results). This is the same as how eventCollection works except it is for the community service. 
-
-- result is for the eventCollection
-- resultss is for the communityServiceCollection
-- results is for the homeCollection
-
-Since we are calling as array for all of them, it will be called as result[] or results[] or resultss[]. Since we just want the first one for both event and community service and there is only one object in the homeData, all of them will follow the idea of [0]. 
-
-If there is any way to make it look simple, please try and modify the code in a better way. It looks not as great as it is.
+While other pages look complicated, this one is very simple. It will look into the peopleData that will be called peopleCollection that will be in the format of Array(and that will be called as results). Once it is found, then it will send those values to the client-side code of the following values. After that, it will render the page. 
 
 
 ### Code for Handlebar or Client Side
 ***
 There are several code files that will be presented here. Please take look at it or go to the files in the code. At the same time, it would make a better understanding if you look at server-side code with the following code together. 
 ```
-{{!Home Page View Template}}
-{{!homePage.handlebars}}
+{{!People Page View Template}}
+{{!peoplePage.handlebars}}
 
-<main class = "home">
-<div id = "welcome">
-  <h1>{{welcome_message}}</h1>
-</div>
-
-<img class = "full-image" src = {{Image1}} >
-
-<div id = "intro">
-  <p>{{Intro}}
-  </p>
-</div>
-
-<img id = "left-side-image" src = {{Image2}}>
-<img id = "right-side-image" src = {{Image3}}>
-
-<div id = "goals"><h2>{{goal_message}}</h2>
-  <ol id = "goals-list">
-    <li class = "goals-number">
-        {{Goal1}}
-    </li>
-    <li class = "goals-number">
-        {{Goal2}}
-    </li>
-    <li class = "goals-number">
-        {{Goal3}}
-    </li>
-  </ol>
-</div>
-
-<img class = "full-image" src = {{Image4}}>
-
-<section id = "peek">
-  <h2 id= "sub-title">{{upcoming_event_message}}</h2>
-    <div class ="all-events">
-      {{> event}}
-    </div>
-    <div class = "all-community-services">
-      {{> communityService}}
-    </div>
-</section>
-
-
+<main class="people-container">
+{{#each PEOPLE}}
+  {{> description}}
+{{/each}}
 </main>
 
 ```
-If you recall from the server-side code, you see a familiar name that is inside the ```{{}}```, which means a replacement for handlebars. What goes inside,```{{}}```, will be printed to the handlebars that will be a complete HTML file yet lighter. 
-You might see  ``` {{> event}}``` or ```{{> communityService}} ```. This will fill the last two code files in this section. 
+If you looked at the server-side code, you will see the word, PEOPLE. Since PEOPLE is an array, it will take each array value and send it to the next file name as description.handlebars. 
+```
+{{!People Description Partial Template}}
+{{!description.handlebars}}
+
+<section class = "member-holder">
+  <div id = "member-name">
+    {{name}}
+  </div>
+  <div id = "member-image">
+    <img src="{{source}}" />
+  </div>
+  <div id = "member-bio">
+    {{description}}
+  </div>
+  <div id = "contact">
+    <a href = "{{link1}}">Email</a>
+  </div>
+  <div id = "contact">
+    <a href="{{link2}}">LinkedIn Profile</a>
+  </div>
+  <div id = "contact">
+    <a href="{{link3}}">Social Media Account</a>
+  </div>
+</section>
+```
+As you see from the MongoDB names, it matches to each field that came from PEOPLE. 
 
 ```
 {{!Main Layout Template}}
@@ -226,77 +175,10 @@ You might see  ``` {{> event}}``` or ```{{> communityService}} ```. This will fi
 
 ```
 The code above is the main page where the navigator bar and the homepage title is presented. We will go over in-depth in Error and Others Page. This code is for a reference.
-```
-{{!communityService.handlebars}}
-<section class = "community-service-holder">
-  <div id = "community-service-picture">
-    <img src={{sourceCom}} />
-  </div>
-  <div id = "community-service-name" class="community-service-name-search">
-    {{nameCom}}
-  </div>
-  <div id = "community-service-details">
-    {{detailsCom}}
-  </div>
-  <div id = "community-service-description">
-    {{descriptionCom}}
-  </div>
-  {{#unless faqtsCom}}
-    <div class="going">Look whos going!</div>
-  <div class="overall">
-  <div class="rsvp-holder">
-  <div id="community-service-rsvp" class = "community-service-rsvp-list{{@index}}">
-    {{#each going}}
-      {{> rsvp}}
-    {{/each}}
-  </div>
-    </div>
-    <div class="buttoninside">
-    {{> button}}
-    </div>
-  {{/unless}}
-  </div>
-</section>
-```
-```
-{{! event.handlebars}}
-<section class = "event-holder">
-  <div id = "event-picture">
-    <img src={{sourceEvent}} />
-  </div>
-  <div id = "event-name" class="event-name-search">
-    {{nameEvent}}
-  </div>
-  <div id = "event-details">
-    {{detailsEvent}}
-  </div>
-  <div id = "event-description">
-    {{descriptionEvent}}
-  </div>
-  {{#unless faqtsEvent}}
-    <div class="going">Look whos going!</div>
-  <div class="overall">
-  <div class="rsvp-holder">
-  <div id="event-rsvp" class = "event-rsvp-list{{@index}}">
-    {{#each going}}
-      {{> rsvp}}
-    {{/each}}
-  </div>
-    </div>
-    <div class="buttoninside">
-    {{> button}}
-    </div>
-  {{/unless}}
-  </div>
-</section>
-
-```
-The last two codes are more focused on either the event page or community service page. However, the home page uses these codes, it will be a good reference for the server-side code. 
-
 
 ### Code for Style
 ***
-For better understanding, it will be great to look at main.handlebars and homePage.handlebars as looking at this code below.
+For better understanding, it will be great to look at main.handlebars, peoplePage.handlebars, and description.handlebars as looking at this code below.
 
 ```
 /* style.css*/
@@ -388,97 +270,66 @@ h3{
     text-decoration: none;
 }
 
-/* Introduction Page Focus Setup */
-
-.home{
+/* Member Page Focus Setup */
+.people-container{
     display: flex;
-    justify-content: center;
+    justify-content: space-evenly;
     flex-wrap: wrap;
 
 }
 
-#welcome{
-    color: #d73f09;
-    font-size: xx-large;
-    padding: 50px 10px;
-    min-width: 805px;
-}
-
-.full-image{
-
-    height: 10%;
-    width: 90%;
-    padding: 10px 50px;
-    text-align: center;
-    justify-content: center;
-
-}
-
-#intro{
-    justify-content: center;
-    text-align: center;
-    padding: 5px 50px;
-    font-size: x-large;
-}
-
-#left-side-image{
-    height: 40%;
-    width: 40%;
-    padding: 20px 50px;
-    padding-right: 30px;
-    text-align: left;
-    justify-content: left;
-
-}
-
-#right-side-image{
-    height: 40%;
-    width: 40%;
-    padding: 20px 50px;
-    padding-left: 30px;
-    text-align: right;
-    justify-content: right;
-
-}
-
-#goals{
-    padding: 10px 300px
-}
-
-#goals h2{
-    padding-bottom: 10px;
-    text-align: center;
-    margin: 0;
-
-}
-
-#goals-list{
-    float:center;
-    font-size: xx-large;
-
-}
-
-.goals-number{
-    padding: 10px 20px;
-    float: center;
-    width: 750px;
-    font-size: x-large;
-}
-
-#peek{
+.member-holder{
     display: flex;
-    justify-content: center;
-    text-align: center;
     flex-wrap: wrap;
+    justify-content: center;
+    border: 5px solid black;
+    margin: 2px;
+    max-width: 1000px;
+    min-width: 800px;
+    min-height: 200px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    background-color: rgb(240,240,240);
+
 }
 
-#sub-title{
-    width: 600px;
-    font-size: xx-large;
+#member-image img{
+    padding-top: 10px;
+    padding-left: 250px;
+    padding-right: 250px;
+    padding-bottom: 20px;
+    width: auto;
+    height: 350px;
+    object-fit: cover;
+
+}
+
+#member-name{
+    color:black;
+    justify-content: flex-end;
+    font-weight: bold;
+    font-size: x-large;
+    padding-right: 300px;
+    padding-left: 300px;
+    height: 30px;
+    padding-top: 5px;
+
+}
+
+#member-bio{
+    padding-right: 100px;
+    padding-left: 100px;
+    text-align: center;
+
+}
+
+#contact{
+    padding: 10px;
+
 }
 
 ```
-The best way is to play around with it by entering something new inside each field and look the new look of the website. There are similar names from main.handlerbars and homePage.handlebars.   
+The best way is to play around with it by entering something new inside each field and look the new look of the website. There are similar names from main.handlerbars, peoplePage.handlebars, and description.handlebars.   
 
 ### MongoDB
 ***
