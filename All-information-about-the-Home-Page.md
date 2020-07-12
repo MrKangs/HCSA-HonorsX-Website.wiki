@@ -38,7 +38,7 @@ Note that the image must be given as a link, which you need to upload to the int
 ***
 To contribute, I would recommend you have good understanding of website development. If you are interested yet don't have the skills, then I would recommend taking CS290 Web Dev class from Oregon State University. The professor will teach the basics of how to develop a website. There will be some code that I will not mention as we go on because we are focusing only on code that are related to Home Page, not the whole thing. If you have questions about some part that was not mentioned on any part of the Wiki, please send a GitHub Issue for clarification. 
 
-### Code for Server Side
+### Code for Server-Side
 ***
 Inside MongoClient.connect(), you will find the code below. This is the only part is used for the server-side code. 
 ```
@@ -47,6 +47,7 @@ const db = client.db('HCSA_HonorsX');
 const homeCollection = db.collection('homeData');
 const eventCollection = db.collection('eventData');
 const communityServiceCollection = db.collection('communityServiceData');
+// This statment will manage the Home Page
   app.get('/', function(req, res, next) {
     homeCollection.find().toArray()
     .then(results => {
@@ -54,6 +55,7 @@ const communityServiceCollection = db.collection('communityServiceData');
       .then(result => {
         communityServiceCollection.find().toArray()
         .then(resultss => {
+          console.log(result[0]);
           res.render("homePage", {
             welcome_message: results[0].Welcome_Message,
             Intro: results[0].intro,
@@ -66,25 +68,18 @@ const communityServiceCollection = db.collection('communityServiceData');
             Image2: results[0].image2,
             Image3: results[0].image3,
             Image4: results[0].image4,
-            sourceEvent: result[0].source,
-            nameEvent: result[0].name,
-            detailsEvent: result[0].details,
-            descriptionEvent: result[0].description,
-            goingEvent: result[0].going,
-            faqtsEvent: "true",
-            sourceCom: resultss[0].source,
-            nameCom: resultss[0].name,
-            detailsCom: resultss[0].details,
-            descriptionCom: resultss[0].description,
-            goingCom: resultss[0].going,
-            faqtsCom: "true"
+            sourceEvent: result[0].sourceEvent,
+            nameEvent: result[0].nameEvent,
+            detailsEvent: result[0].detailsEvent,
+            descriptionEvent: result[0].descriptionEvent,
+            faqtsEvent: 1,
+            sourceCom: resultss[0].sourceCom,
+            nameCom: resultss[0].nameCom,
+            detailsCom: resultss[0].detailsCom,
+            descriptionCom: resultss[0].descriptionCom,
+            faqtsCom: 1
           });
         })
-
-      console.log("Serving the Home Page");
-      res.status(200);
-    });    
-  })});
 ```
 Once we call the address that has no ending after "/", it will look into the homeCollection first. In the homeCollection, it will be on object that will be printed stuff such as welcome message and other stuff that is related to the main home page where it says results[0].
 Then we that results(from homeCollection) in our hand, we will look into the eventCollection that will be called as result. This will add an event to the upcoming event and community service part. Anything that is related to result will be part of eventCollection.
